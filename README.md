@@ -9,7 +9,7 @@ https://blue2sea.com/order/querySubscriptionLink?coupon=BQK26H
 ## 订阅链接&加时卡
 当前最新公共订阅链接为（每日21点30分更新第二天的链接）：
 ```
-https://blue2sea.com/clash/7668d594abb4ab7cb554ed5178655c12
+https://blue2sea.com/clash/556c1c263ce5bf77ca4f516377e13626
 ```
 当前最新加时卡代码为（每30分钟更新1次）：
 ```
